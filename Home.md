@@ -1,0 +1,6 @@
+# The CEDRIC Ontology 
+The CEDRIC is designed to support the specification of a research team's requests for data from the CEDRIC data repository.  It defines a **DataRequest** as consisting of a **Requester**, **ResearchTeam**, and a **DataSetSpec**. A **DataSetSpec** consists of one or more **EHRDataCollection**, where each **EHRDataCollection** defines a query involving one or more one or more **EHRClass**. The **EHRDataCollection** may have more or more **DataElementSection** or **DataElementCollectionSelection**. A **DataElementSelection** points to a **DataElement** defined by an attribute (e.g., birthday)of an EHR class and can specify a **FilterRule** and a **DataManipulationTechnique** that should be applied to the data element. A **DataElementCollectionSelection** is similar to a **DataElementSelection**, except that it points to a **DataElementCollection** of **DataElements** (e.g., longitude and latitude).
+
+![CEDRIC](https://user-images.githubusercontent.com/1760964/221477547-c3ef5a55-0fff-45a4-bac3-bd7658e2b65f.jpg)
+
+A **Requestor** is a **Person** playing a **RequestorRole**.
