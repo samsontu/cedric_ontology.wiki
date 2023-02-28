@@ -1,5 +1,9 @@
 # The CEDRIC Ontology 
-The CEDRIC is designed to support the specification of a research team's requests for data from the CEDRIC data repository.  It defines a **DataRequest** as consisting of a **Requester**, **ResearchTeam**, and a **DataSetSpec**. A **DataSetSpec** consists of one or more **EHRDataCollection**, where each **EHRDataCollection** defines a query involving one or more one or more **EHRClass**. The **EHRDataCollection** may have more or more **DataElementSection** or **DataElementCollectionSelection**. A **DataElementSelection** points to a **DataElement** defined by an *attribute* (e.g., birthday)of an EHR class and can specify a **FilterRule** and a **DataManipulationTechnique** that should be applied to the data element. A **DataElementCollectionSelection** is similar to a **DataElementSelection**, except that it points to a **DataElementCollection** of **DataElement**s (e.g., longitude and latitude).
+The CEDRIC is designed to support the specification of a research team's requests for data from the CEDRIC data repository.  It defines a **DataRequest** as consisting of a **Requester**, **ResearchTeam**, and a **DataSetSpec**. 
+
+A **DataSetSpec** consists of one or more **EHRDataCollection**, where each **EHRDataCollection** is designed to specify a query involving one or more one or more **EHRClass**s. The **EHRDataCollection** may have more or more **DataElementSelection** or **DataElementCollectionSelection**. 
+
+A **DataElementSelection** points to a **DataElement** defined by an *attribute* (e.g., birthday)of an EHR class and can specify a **FilterRule** and a **DataManipulationTechnique** that should be applied to the data element. A **DataElementCollectionSelection** is similar to a **DataElementSelection**, except that it points to a **DataElementCollection** of **DataElement**s (e.g., longitude and latitude).
 
 A **DataElement** has a *privacy level* and possible **RowDataManipulationTechnique**s or **PopulationDataManipulationTechnique**s. 
 
